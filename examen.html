@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Malanda Chaty | Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-950 text-white">
+
+<div class="flex">
+
+  <!-- ================= SIDEBAR ================= -->
+  <aside class="hidden md:flex w-72 h-screen fixed bg-black border-r border-gray-800 p-8 flex-col justify-between">
+    
+    <div>
+      <h1 class="text-2xl font-bold text-yellow-500">Malanda Chaty</h1>
+      <p class="text-gray-400 text-sm mb-10">Développeur Web Frontend</p>
+
+      <nav class="space-y-5">
+        <a href="#home" class="block hover:text-yellow-500 transition">Accueil</a>
+        <a href="#about" class="block hover:text-yellow-500 transition">À propos</a>
+        <a href="#skills" class="block hover:text-yellow-500 transition">Compétences</a>
+        <a href="#projects" class="block hover:text-yellow-500 transition">Projets</a>
+        <a href="#contact" class="block hover:text-yellow-500 transition">Contact</a>
+      </nav>
+    </div>
+
+    <p class="text-gray-600 text-sm">
+      © 2026 Tous droits réservés
+    </p>
+  </aside>
+
+  <!-- ================= CONTENU ================= -->
+  <main class="ml-0 md:ml-72 w-full">
+
+    <!-- HERO -->
+    <section id="home" class="min-h-screen flex flex-col md:flex-row items-center px-6 md:px-20 gap-10">
+      <!-- PHOTO -->
+      <div class="relative">
+        <img src="509438734_3093052107524640_8064982854707140297_n.jpg" 
+             alt="Malanda Chaty"
+             class="w-64 md:w-80 h-64 md:h-80 object-cover rounded-3xl shadow-2xl border-4 border-yellow-500">
+        <div class="absolute inset-0 rounded-3xl border-4 border-yellow-500 blur-xl opacity-30"></div>
+      </div>
+
+      <!-- TEXTE -->
+      <div>
+        <h2 class="text-4xl md:text-5xl font-bold mb-6">
+          Salut, je suis <span class="text-yellow-500">Malanda Chaty</span>
+        </h2>
+        <p class="text-gray-400 mb-8 max-w-xl">
+          Étudiant en Génie Informatique spécialisé en développement web frontend.
+          Je crée des interfaces modernes, rapides et élégantes.
+        </p>
+        <a href="#projects" class="bg-yellow-500 text-black px-8 py-3 rounded-xl font-semibold hover:bg-yellow-400 transition">
+          Voir mes projets
+        </a>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="py-32 px-6 md:px-20 bg-gray-900">
+      <h2 class="text-4xl font-bold text-yellow-500 mb-8">À propos</h2>
+      <p class="text-gray-400 max-w-3xl leading-relaxed">
+        Je suis étudiant en génie informatique passionné par le développement web.
+        Je crée des interfaces modernes et responsives avec HTML, Tailwind CSS et JavaScript.
+        Mon objectif est de devenir développeur web professionnel et de réaliser des projets innovants.
+      </p>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="py-32 px-6 md:px-20">
+      <h2 class="text-4xl font-bold text-yellow-500 mb-10">Compétences</h2>
+
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+
+        <!-- HTML -->
+        <div class="bg-gray-800 p-8 rounded-2xl text-center hover:scale-105 transition flex flex-col items-center">
+          <img src="https://cdn-icons-png.flaticon.com/512/732/732212.png" alt="HTML" class="w-16 h-16 mb-4">
+          <span>HTML</span>
+        </div>
+
+        <!-- Tailwind CSS -->
+        <div class="bg-gray-800 p-8 rounded-2xl text-center hover:scale-105 transition flex flex-col items-center">
+          <img src="https://cdn-icons-png.flaticon.com/512/5968/5968672.png" alt="Tailwind CSS" class="w-16 h-16 mb-4">
+          <span>Tailwind CSS</span>
+        </div>
+
+        <!-- JavaScript -->
+        <div class="bg-gray-800 p-8 rounded-2xl text-center hover:scale-105 transition flex flex-col items-center">
+          <img src="https://cdn-icons-png.flaticon.com/512/5968/5968292.png" alt="JavaScript" class="w-16 h-16 mb-4">
+          <span>JavaScript</span>
+        </div>
+
+        <!-- Git & GitHub -->
+        <div class="bg-gray-800 p-8 rounded-2xl text-center hover:scale-105 transition flex flex-col items-center">
+          <img src="https://cdn-icons-png.flaticon.com/512/25/25231.png" alt="Git & GitHub" class="w-16 h-16 mb-4">
+          <span>Git & GitHub</span>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="py-32 px-6 md:px-20 bg-gray-900">
+      <h2 class="text-4xl font-bold text-yellow-500 mb-10">Projets</h2>
+
+      <div class="grid md:grid-cols-2 gap-10">
+
+        <!-- Projet 1 -->
+        <div class="bg-gray-800 p-6 rounded-2xl hover:scale-105 transition flex flex-col items-center">
+          <img src="c:\Users\chaty def\Downloads\383a1cc2-d447-494a-823d-ddb8d652e706.png" alt="Affiche Princess Service" class="w-full h-48 object-cover rounded-xl mb-4">
+          <h3 class="text-xl font-bold mb-2">Affiche de Princess Service</h3>
+          <p class="text-gray-400 text-center">Portfolio responsive moderne avec Tailwind CSS.</p>
+        </div>
+
+        <!-- Projet 2 -->
+        <div class="bg-gray-800 p-6 rounded-2xl hover:scale-105 transition flex flex-col items-center">
+          <img src="c.avif" alt="Photo Portrait" class="w-full h-48 object-cover rounded-xl mb-4">
+          <h3 class="text-xl font-bold mb-2">Photo Portrait</h3>
+          <p class="text-gray-400 text-center">Création d’un site web professionnel responsive.</p>
+        </div>
+        <!-- Projet 3 -->
+        <div class="bg-gray-800 p-6 rounded-2xl hover:scale-105 transition flex flex-col items-center">
+          <img src="c:\Users\chaty def\Downloads\images (1).jpg" alt="Affiche Princess Service" class="w-full h-48 object-cover rounded-xl mb-4">
+          <h3 class="text-xl font-bold mb-2">Affiche de la fete de l'independance</h3>
+          <p class="text-gray-400 text-center">vive l independance congolaise</p>
+        </div>
+        <!-- Projet 4 -->
+        <div class="bg-gray-800 p-6 rounded-2xl hover:scale-105 transition flex flex-col items-center">
+          <img src="c:\Users\chaty def\Downloads\f2426c10d5ea93f0b5f0172579c91d30.jpg" alt="Affiche Princess Service" class="w-full h-48 object-cover rounded-xl mb-4">
+          <h3 class="text-xl font-bold mb-2">Affiche du Restaurent hilton</h3>
+          <p class="text-gray-400 text-center">Bonne degustation🥰😍</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="py-20 border-t border-yellow-500 text-center px-6 md:px-20">
+      <h2 class="text-3xl font-bold mb-6 text-yellow-500 underline">Contact</h2>
+      <p class="text-gray-300 mb-4">Pour me contacter, cliquez sur le lien ci-dessous :</p>
+      <a href="mailto:tonemail@example.com" class="bg-yellow-500 text-black px-6 py-3 rounded-lg font-semibold hover:bg-yellow-400 transition">
+        Envoyer un email
+      </a>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="border-t border-yellow-500 text-yellow-500 text-center p-8 bg-black">
+      <p>© 2026 Malanda Chaty | Tous droits réservés</p>
+      <div class="flex justify-center mt-4 space-x-6">
+        <a href="https://www.linkedin.com/feed/" target="_blank" class="hover:text-white transition">LinkedIn</a>
+        <a href="https://github.com/chatymalanda" target="_blank" class="hover:text-white transition">GitHub</a>
+        <a href="https://facebook.com/" target="_blank" class="hover:text-white transition">Facebook</a>
+        <a href="https://instagram.com/" target="_blank" class="hover:text-white transition">Instagram</a>
+      </div>
+    </footer>
+
+  </main>
+</div>
+
+</body>
+</html>
